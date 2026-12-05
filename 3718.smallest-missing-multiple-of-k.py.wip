@@ -1,0 +1,16 @@
+#
+# @lc app=leetcode id=3718 lang=python3
+#
+# [3718] Smallest Missing Multiple of K
+#
+
+# @lc code=start
+class Solution:
+    def missingMultiple(self, nums: List[int], k: int) -> int:
+        i: int = 1
+        while True:
+            if k * i not in nums:
+                return i * k
+            i+=1
+        return -1
+# @lc code=end
