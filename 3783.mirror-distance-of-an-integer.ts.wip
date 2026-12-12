@@ -6,7 +6,6 @@
 
 // @lc code=start
 function mirrorDistance(n: number): number {
-    
+  return Math.abs(n - parseInt(n.toString().split("").reverse().join("")))
 };
 // @lc code=end
-
